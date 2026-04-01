@@ -1,0 +1,47 @@
+# 生命体征关键词字典
+# 格式：类型,关键词/模式,正常范围,单位,严重阈值
+# 类型包括：blood_pressure(血压),temperature(体温),heart_rate(心率),respiratory_rate(呼吸频率),spo2(血氧饱和度),blood_glucose(血糖),weight(体重),height(身高)
+
+# 血压
+blood_pressure,BP,90-140/60-90,mmHg,140/90
+blood_pressure,血压,90-140/60-90,mmHg,140/90
+blood_pressure,blood pressure,90-140/60-90,mmHg,140/90
+
+# 体温
+temperature,T,36.0-37.5,℃,37.5
+temperature,体温,36.0-37.5,℃,37.5
+temperature,temp,36.0-37.5,℃,37.5
+temperature,temperature,36.0-37.5,℃,37.5
+
+# 心率
+heart_rate,HR,60-100,bpm,100
+heart_rate,心率,60-100,bpm,100
+heart_rate,pulse,60-100,bpm,100
+heart_rate,脉搏,60-100,bpm,100
+
+# 呼吸频率
+respiratory_rate,RR,12-20,次/分,20
+respiratory_rate,呼吸,12-20,次/分,20
+respiratory_rate,呼吸频率,12-20,次/分,20
+
+# 血氧饱和度
+spo2,SpO2,95-100,%,90
+spo2,血氧,95-100,%,90
+spo2,血氧饱和度,95-100,%,90
+
+# 血糖
+blood_glucose,血糖,70-140,mg/dL,200
+blood_glucose,BG,70-140,mg/dL,200
+blood_glucose,blood glucose,70-140,mg/dL,200
+
+# 体重
+weight,体重,kg,kg,-
+
+# 身高
+height,身高,cm,cm,-
+
+# 中心静脉压
+cvp,CVP,5-12,cmH2O,15
+
+# 呼吸指数
+gcs,GCS,15,分,-
